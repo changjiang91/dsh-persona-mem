@@ -1,6 +1,6 @@
 {
   "name": "dsh-persona-mem",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DSH 插件：人格蒸馏 + 日记。原料天天攒、人格按周期定型，日记记她主观在意的几件事。",
   "keywords": [
     "dsh",
@@ -52,5 +52,17 @@
         "@deepseek-ai/dsh-client-ui-settings-plugins"
       ]
     }
+  },
+  "author": {
+    "name": "changjiang91",
+    "email": "changjiang91@users.noreply.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/changjiang91/dsh-persona-mem.git"
+  },
+  "homepage": "https://github.com/changjiang91/dsh-persona-mem#readme",
+  "bugs": {
+    "url": "https://github.com/changjiang91/dsh-persona-mem/issues"
   }
 }
